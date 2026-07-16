@@ -1,28 +1,125 @@
-body {
-    font-family: Arial, sans-serif;
-    max-width: 600px;
-    margin: 40px auto;
-    padding: 0 20px;
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
 }
 
-h1 {
-    text-align: center;
+body{
+    background:#f4f4f4;
+    color:#333;
+    transition:0.4s;
 }
 
-section {
-    border: 1px solid #acc;
-    padding: 16px;
-    margin-bottom: 16px;
-    border-radius: 6px;
+header{
+    background:#0077cc;
+    color:white;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
 }
 
-button {
-    padding: 6px 14px;
-    margin-right: 6px;
-    cursor: pointer;
+header button{
+    padding:10px 15px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
 }
 
-input {
-    padding: 6px;
-    margin-right: 6px;
+.profil{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:40px;
+    padding:40px;
+    flex-wrap:wrap;
+}
+
+.profil img{
+    width:180px;
+    border-radius:50%;
+    border:5px solid #0077cc;
+}
+
+.info{
+    max-width:500px;
+}
+
+.info h2{
+    margin-bottom:10px;
+}
+
+.info p{
+    margin-bottom:20px;
+    line-height:1.6;
+}
+
+table{
+    border-collapse:collapse;
+}
+
+table td{
+    padding:8px;
+}
+
+.hobi{
+    padding:40px;
+    text-align:center;
+}
+
+.card{
+    display:inline-block;
+    width:250px;
+    background:white;
+    margin:10px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.kontak{
+    text-align:center;
+    padding:40px;
+}
+
+.kontak button{
+    padding:12px 25px;
+    background:#0077cc;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+
+/* Dark Mode */
+
+.dark{
+    background:#1b1b1b;
+    color:white;
+}
+
+.dark .card{
+    background:#333;
+    color:white;
+}
+
+.dark table{
+    color:white;
+}
+
+.dark header{
+    background:#111;
+}
+
+.dark footer{
+    background:black;
 }

@@ -1,41 +1,78 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dasar Javascript</title>
-    <link rel="stylsheet" href="style.css">
+    <title>Biografi Saya</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Dasar Javascript</h1>
 
-    <section>
-        <h2>Output</h2>
-        <button id="btn-alert">Tampilkan Alert</button>
-        <button id="btn-tulis">Tulis ke halaman</button>
-        <p id="hasil-output"></p>
+    <header>
+        <h1>Biografi Saya</h1>
+        <button id="modeBtn">🌙 Dark Mode</button>
+    </header>
+
+    <section class="profil">
+        <img src="https://via.placeholder.com/180" alt="Foto Profil">
+
+        <div class="info">
+            <h2>Nama Lengkap</h2>
+            <p>
+                Halo! Saya adalah seorang mahasiswa yang memiliki minat
+                di bidang Teknologi Informasi, Artificial Intelligence,
+                dan Pengembangan Web.
+            </p>
+
+            <table>
+                <tr>
+                    <td><b>Nama</b></td>
+                    <td>: Nama Anda</td>
+                </tr>
+                <tr>
+                    <td><b>Umur</b></td>
+                    <td>: 20 Tahun</td>
+                </tr>
+                <tr>
+                    <td><b>Asal</b></td>
+                    <td>: Indonesia</td>
+                </tr>
+                <tr>
+                    <td><b>Pendidikan</b></td>
+                    <td>: Teknik Informatika</td>
+                </tr>
+            </table>
+        </div>
     </section>
 
-    <section>
-        <h2>Kondisi</h2>
-        <input type="number" id="input-nilai" placeholder="Masukkan nilai(0-100)">
-        <button id="btn-cek">Cek Nilai</button>
-        <p id="hasil-kondisi"></p>
+    <section class="hobi">
+        <h2>Hobi</h2>
+
+        <div class="card">
+            <h3>💻 Programming</h3>
+            <p>Suka membuat aplikasi dan website.</p>
+        </div>
+
+        <div class="card">
+            <h3>🤖 AI</h3>
+            <p>Belajar Machine Learning dan Deep Learning.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎮 Gaming</h3>
+            <p>Bermain game untuk mengisi waktu luang.</p>
+        </div>
     </section>
 
-    <section>
-        <h2>Perulangan</h2>
-        <button id="btn-loop">Jalankan loop</button>
-        <p id="hasil-loop"></p>
+    <section class="kontak">
+        <h2>Kontak</h2>
+        <button onclick="tampilPesan()">Hubungi Saya</button>
     </section>
 
-    <section>
-        <h2>DOM & Events</h2>
-        <input type="text" id="input-nama" placeholder="Masukkan nama">
-        <button id="btn-sapa">Sapa</button>
-        <p id="hasil-dom"></p>
-    </section>
- 
+    <footer>
+        <p>&copy; 2026 Biografi Saya</p>
+    </footer>
+
     <script src="index.js"></script>
 </body>
 </html>
